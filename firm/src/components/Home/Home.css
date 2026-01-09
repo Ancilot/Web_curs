@@ -1,0 +1,113 @@
+.main-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.home-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.home-item {
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid #fafafa;
+  border-radius: 10px;
+  padding: 20px;
+  width: calc(50% - 10px); /* Две карточки в ряд с отступом */
+  min-width: 300px;
+  transition: transform 0.2s;
+  color: #ffffff;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.home-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(255, 255, 255, 0.1);
+}
+
+.home-item__image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+.home-item__content .home-title {
+  font-size: 1.5em;
+  margin: 0 0 10px;
+  color: #ecf0f1;
+  background-color: #2c3e50;
+  padding: 10px;
+  border-radius: 5px;
+  position: relative;
+}
+
+.home-item__content .home-title:after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 3px;
+  background-color: #f39c12;
+  position: absolute;
+  bottom: -3px;
+  left: 0;
+}
+
+.home-item__meta {
+  display: block;
+  color: #bdc3c7;
+  margin-bottom: 10px;
+  font-style: italic;
+  font-size: 0.9em;
+}
+
+.home-item__content .home-preview {
+  font-size: 1em;
+  color: #ecf0f1;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .home-item {
+    width: 100%; /* На мобильных одна карточка в ряд */
+  }
+  
+  .main-container {
+    padding: 10px;
+  }
+}
+.home-item__read-more {
+  display: inline-block;
+  background-color: #334f61;
+  color: white;
+  text-decoration: none;
+  padding: 10px 10px;
+  border-radius: 5px;
+  font-weight: 550;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  border: 2px solid #dba134;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.home-item__read-more:hover {
+  background-color: transparent;
+  color: #3498db;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 10px rgba(52, 152, 219, 0.3);
+}
+
+.home-item__read-more::after {
+  margin-left: 5px;
+  transition: transform 0.3s ease;
+}
+
+.home-item__read-more:hover::after {
+  transform: translateX(3px);
+}

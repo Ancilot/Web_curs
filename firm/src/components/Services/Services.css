@@ -1,0 +1,62 @@
+.main-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Карточка */
+.card {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid #444;
+  border-radius: 10px;
+  padding: 20px;
+  color: #fff;
+}
+
+/* Картинка */
+.card img {
+  width: 200px;
+  min-width: 200px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Правая колонка */
+.card-content {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Заголовок */
+.card-content h2 {
+  margin: 0 0 10px 0;
+  font-size: 1.4rem;
+}
+
+/* Текст */
+.card-content p {
+  margin: 0;
+  line-height: 1.5;
+  color: #ddd;
+}
+
+/* Мобильная версия */
+@media (max-width: 768px) {
+  .card {
+    flex-direction: column;
+  }
+
+  .card img {
+    width: 100%;
+    height: auto;
+  }
+}

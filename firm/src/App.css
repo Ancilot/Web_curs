@@ -1,0 +1,116 @@
+/* Базовые стили для всего сайта */
+:root {
+  --main-bg-color: #000000;
+  --main-text-color: #ffffff;
+  --accent-color: #3498db;
+  --header-footer-bg: #1a1a1a;
+  --card-bg: rgba(255, 255, 255, 0.05);
+  --card-border: #444;
+  --font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-family);
+  font-size: 16px;
+  background-color: var(--main-bg-color);
+  color: var(--main-text-color);
+  line-height: 1.5;
+}
+
+/* Контейнер для контента страниц */
+.main-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Ссылки */
+a {
+  color: var(--accent-color);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Кнопки */
+button {
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: var(--header-footer-bg);
+  color: var(--main-text-color);
+  transition: all 0.2s;
+}
+
+button:hover {
+  background-color: var(--accent-color);
+  color: #fff;
+}
+
+/* Заголовки */
+h1, h2, h3 {
+  margin: 0 0 10px 0;
+}
+
+/* Карточки для услуг или информации */
+.card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.card img {
+  max-width: 100%;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+/* Формы (контакты, админка) */
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: 1px solid #555;
+  background-color: #111;
+  color: #fff;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input:focus, textarea:focus {
+  outline: 2px solid var(--accent-color);
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .main-container {
+    padding: 10px;
+  }
+  .card {
+    padding: 15px;
+  }
+}
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* высота контейнера = высоте окна */
+}
+
+.app-main {
+  flex: 1; /* main занимает всё доступное пространство между Header и Footer */
+}

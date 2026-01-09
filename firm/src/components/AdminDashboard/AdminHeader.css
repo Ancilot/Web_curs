@@ -1,0 +1,61 @@
+.admin-header {
+  background: #0d0d0d;
+  padding: 0 20px;
+  border-bottom: 1px solid #333;
+  height: 70px;
+}
+
+.admin-header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.admin-logo {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.admin-logo a {
+  color: #3498db;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.admin-logo a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.admin-logo h2 {
+  margin: 0;
+  color: #fff;
+  font-size: 20px;
+}
+
+.admin-user {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  color: #ccc;
+}
+
+.logout-button {
+  background: #ff4444;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.logout-button:hover {
+  background: #cc0000;
+}
